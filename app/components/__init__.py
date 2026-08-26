@@ -1,0 +1,1 @@
+"""Reusable Streamlit rendering components (charts, tables, sidebar)."""
