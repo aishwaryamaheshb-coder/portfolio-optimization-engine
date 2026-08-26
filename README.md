@@ -2,7 +2,7 @@
 
 A production-quality implementation of **Modern Portfolio Theory** using convex optimization, built to demonstrate quantitative finance fundamentals alongside real software engineering practice: layered architecture, single-responsibility modules, type hints, and independently-verified correctness at every stage.
 
-**[Live demo screenshot / link here]**
+**[![alt text](<Screenshot 2026-08-27 at 1.47.35 AM.png>) ![alt text](<Screenshot 2026-08-27 at 1.47.27 AM.png>) ![alt text](<Screenshot 2026-08-27 at 1.47.11 AM.png>)![alt text](<Screenshot 2026-08-27 at 1.47.01 AM.png>)]**
 
 ---
 
@@ -94,4 +94,5 @@ MIT
 
 ## Author
 
-Aishwarya Mahesh — [LinkedIn] — [Portfolio/GitHub]
+Aishwarya Mahesh — [www.linkedin.com/in/aishwarya-
+mahesh-578143384] — [github.com/aishwaryamaheshb-coder]
