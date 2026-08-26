@@ -2,7 +2,9 @@
 
 A production-quality implementation of **Modern Portfolio Theory** using convex optimization, built to demonstrate quantitative finance fundamentals alongside real software engineering practice: layered architecture, single-responsibility modules, type hints, and independently-verified correctness at every stage.
 
-**[![alt text](<Screenshot 2026-08-27 at 1.47.35 AM.png>) ![alt text](<Screenshot 2026-08-27 at 1.47.27 AM.png>) ![alt text](<Screenshot 2026-08-27 at 1.47.11 AM.png>)![alt text](<Screenshot 2026-08-27 at 1.47.01 AM.png>)]**
+**![Portfolio Optimization Engine Dashboard](screenshots/image1.png)![Portfolio Allocation](screenshots/image2.png)
+![Efficient Frontier](screenshots/image3.png)
+![Backtest Results](screenshots/image4.png)**
 
 ---
 
